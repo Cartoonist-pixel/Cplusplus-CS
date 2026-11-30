@@ -1,3 +1,7 @@
+//Josh Crum
+//Period 3
+//final
+//3 hours
 #include <iostream>
 #include <string>
 #include <thread>
