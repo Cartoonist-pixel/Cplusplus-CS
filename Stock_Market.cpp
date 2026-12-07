@@ -74,8 +74,8 @@ void sellStock(Stock& stock, float& cash, int& sharesOwned, int quantityToSell, 
 }
 
 int main() {
-    // Base price of 250
-    Stock myStock("TECH", 250.0f);
+    // Base price of 1
+    Stock myStock("Mr. A Soul", 1.0f);
 
     float cash = 1000.0f; // Starting balance
     int sharesOwned = 0; // Owned stocks
@@ -86,7 +86,7 @@ int main() {
     // RNG setup for percentage shift
     std::random_device rd;  
     std::mt19937 gen(rd()); 
-    std::uniform_int_distribution<int> dist(-20, 20);
+    std::uniform_int_distribution<int> dist(-1000, 1000);
 
     char choice;
     int quantity;
